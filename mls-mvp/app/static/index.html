@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medico-Legal Summarizer</title>
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<header class="top">
+  <strong class="brand">Medico-Legal Summarizer</strong>
+  <nav><a href="#" id="nav-home">Cases</a></nav>
+  <label class="who">Signed in as <input id="user" value="agent" size="10" aria-label="Your name"></label>
+</header>
+
+<main id="home" class="page">
+  <section class="panel">
+    <div class="row-between">
+      <h1>Cases</h1>
+      <button id="demo" class="primary" type="button">Load demo case (synthetic records)</button>
+    </div>
+    <table class="cases">
+      <thead><tr><th>#</th><th>Case</th><th>Client</th><th>Pages</th><th>Status</th><th>Reviewed</th><th></th></tr></thead>
+      <tbody id="case-list"></tbody>
+    </table>
+  </section>
+  <section class="panel">
+    <h2>New case</h2>
+    <form id="new-case" class="form-grid">
+      <label>Case name<input name="name" required placeholder="e.g. WC-0143"></label>
+      <label>Client<input name="client" placeholder="Law firm or insurer"></label>
+      <label>Claimant label<input name="claimant" placeholder="Claimant A"></label>
+      <label>Date of injury<input name="date_of_injury" placeholder="MM/DD/YYYY"></label>
+      <label class="wide">Record PDFs<input type="file" name="files" accept="application/pdf" multiple required></label>
+      <p class="note wide">Use synthetic or de-identified files only. Real patient records need the security sign-off first.</p>
+      <button class="primary" type="submit">Upload and process</button>
+      <span id="upload-msg" class="note"></span>
+    </form>
+  </section>
+</main>
+
+<main id="case" class="page hidden">
+  <section class="case-head">
+    <div>
+      <h1 id="case-title"></h1>
+      <p id="case-meta" class="note"></p>
+    </div>
+    <div class="progress-box">
+      <div class="progress"><div id="progress-bar"></div></div>
+      <span id="progress-text" class="note"></span>
+    </div>
+    <div class="actions">
+      <button id="generate" class="primary" type="button" disabled>Generate summary</button>
+      <a id="download" class="button hidden" href="#">Download package</a>
+    </div>
+  </section>
+  <p id="processing" class="banner hidden"></p>
+  <div class="toolbar">
+    <div class="tabs" id="tabs"></div>
+    <div class="filters">
+      <label>Show
+        <select id="filter">
+          <option value="all">All rows</option>
+          <option value="todo">Not reviewed</option>
+          <option value="incomplete">Extraction = No</option>
+          <option value="manual">Manual entry required</option>
+          <option value="summary">Summary rows</option>
+          <option value="flags">Rows with flags</option>
+        </select>
+      </label>
+    </div>
+  </div>
+  <div class="workspace">
+    <div class="grid-wrap">
+      <table class="grid">
+        <thead>
+          <tr class="groups">
+            <th colspan="5" class="g-meta">Input metadata (pipeline)</th>
+            <th colspan="5" class="g-out">Extracted output (pipeline)</th>
+            <th colspan="3" class="g-agent">Agent fields</th>
+          </tr>
+          <tr>
+            <th class="g-meta">Page #</th><th class="g-meta">Report #</th><th class="g-meta">Report name</th><th class="g-meta">Doctor</th><th class="g-meta">Section</th>
+            <th class="g-out">Extraction complete</th><th class="g-out">GenAI flag</th><th class="g-out">Extracted output (total)</th><th class="g-out">Extracted output (summary)</th><th class="g-out">Source</th>
+            <th class="g-agent">Manually edited output</th><th class="g-agent stick-inc">Include</th><th class="g-agent stick-rev">Reviewed</th>
+          </tr>
+        </thead>
+        <tbody id="grid-body"></tbody>
+      </table>
+      <div class="pager"><button id="back" type="button">Back</button><button id="next" type="button">Next</button></div>
+    </div>
+    <aside class="viewer">
+      <div class="viewer-head"><strong id="viewer-title">Source page</strong>
+        <span><button id="pg-prev" type="button" aria-label="Previous page">‹</button><span id="pg-label"></span><button id="pg-next" type="button" aria-label="Next page">›</button></span>
+      </div>
+      <img id="page-img" alt="Source page" src="">
+      <p class="note" id="viewer-note">Click a row's page link to see its source.</p>
+    </aside>
+  </div>
+</main>
+<div id="toast" class="toast hidden" role="status"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

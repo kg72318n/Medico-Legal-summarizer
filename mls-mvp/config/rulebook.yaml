@@ -1,0 +1,285 @@
+version: v0.1
+source: MLS solution tracker
+report_types:
+  Cover letter:
+    output_section: Cover letters
+    titles:
+    - COVER LETTER
+    - DECLARATION
+    input: simple pdf
+    sections:
+    - name: Full
+      rule: copy
+  EKG:
+    output_section: Diagnostic reports
+    titles:
+    - ELECTROCARDIOGRAM
+    - EKG REPORT
+    - ECG REPORT
+    input: image
+    sections:
+    - name: Impression
+      rule: copy
+      synonyms:
+      - Interpretation
+      - Assessment
+  X-ray:
+    output_section: Diagnostic reports
+    titles:
+    - X-RAY
+    - RADIOGRAPH
+    input: image
+    sections:
+    - name: Conclusion
+      rule: copy
+      synonyms:
+      - Conclusions
+  2-D Echocardiogram:
+    output_section: Diagnostic reports
+    titles:
+    - ECHOCARDIOGRAM
+    input: image
+    sections:
+    - name: Findings
+      rule: copy
+      synonyms:
+      - Finding
+  Ultrasound:
+    output_section: Diagnostic reports
+    titles:
+    - ULTRASOUND
+    input: pdf
+    sections:
+    - name: Findings
+      rule: copy
+      synonyms:
+      - Finding
+    - name: Impression
+      rule: copy
+      synonyms:
+      - Interpretation
+      - Assessment
+  MRI:
+    output_section: Diagnostic reports
+    titles:
+    - MRI
+    - MAGNETIC RESONANCE
+    input: pdf
+    sections:
+    - name: Comparison
+      rule: copy
+    - name: Findings
+      rule: copy
+      synonyms:
+      - Finding
+    - name: Impression
+      rule: copy
+      synonyms:
+      - Interpretation
+      - Assessment
+  Holter Monitoring Report:
+    output_section: Diagnostic reports
+    titles:
+    - HOLTER
+    input: image
+    sections:
+    - name: Findings
+      rule: copy
+      synonyms:
+      - Finding
+  Sleep Study:
+    output_section: Diagnostic reports
+    titles:
+    - SLEEP STUDY
+    - POLYSOMNOGRAPHY
+    - SLEEP SUMMARY REPORT
+    input: image
+    sections:
+    - name: Conclusion
+      rule: copy
+      synonyms:
+      - Conclusions
+  Imaging and Oncology:
+    output_section: Surgery/operative reports
+    titles:
+    - IMAGING AND ONCOLOGY
+    input: image
+    sections:
+    - name: Procedure performed
+      rule: copy
+  Operative report:
+    output_section: Surgery/operative reports
+    titles:
+    - OPERATIVE REPORT
+    input: image
+    sections:
+    - name: Preoperative Diagnoses
+      rule: copy
+    - name: Postoperative Diagnoses
+      rule: copy
+    - name: Procedure
+      rule: copy
+  Progress Note:
+    output_section: Medical records
+    titles:
+    - PROGRESS NOTE
+    input: handwritten
+    sections:
+    - name: Chief Complaint
+      rule: manual
+      synonyms:
+      - CC
+    - name: Diagnosis
+      rule: manual
+      synonyms:
+      - Diagnoses
+  ENT Summary:
+    output_section: Medical records
+    titles:
+    - ENT SUMMARY
+    input: image
+    sections:
+    - name: Indication
+      rule: copy
+    - name: Summary
+      rule: copy
+  Office Visit:
+    output_section: Medical records
+    titles:
+    - OFFICE VISIT
+    input: handwritten or pdf
+    sections:
+    - name: Subjective
+      rule: copy
+    - name: Diagnoses
+      rule: copy
+      synonyms:
+      - Diagnosis
+    - name: Plan
+      rule: copy
+  Consultation Report:
+    output_section: Medical records
+    titles:
+    - CONSULTATION REPORT
+    input: part summary/c&p
+    sections:
+    - name: Chief Complaint
+      rule: copy
+      synonyms:
+      - CC
+    - name: History of Present Illness
+      rule: copy
+      synonyms:
+      - HPI
+    - name: Past Medical History
+      rule: copy
+    - name: Medications
+      rule: copy
+    - name: Diagnoses
+      rule: copy
+      synonyms:
+      - Diagnosis
+    - name: Plan
+      rule: copy
+  Medical-Legal Report:
+    output_section: Medical records
+    titles:
+    - MEDICAL-LEGAL REPORT
+    - MEDICAL LEGAL EVALUATION
+    input: image
+    sections:
+    - name: Job description
+      rule: summary
+    - name: History of Present Illness
+      rule: summary
+      synonyms:
+      - HPI
+    - name: Prior Occupations
+      rule: summary
+      to_confirm: true
+    - name: Past Medical History
+      rule: copy
+    - name: Past Surgical History
+      rule: copy
+    - name: Social History
+      rule: summary
+    - name: Medications
+      rule: copy
+    - name: Work History
+      rule: copy
+    - name: Diagnoses
+      rule: copy
+      synonyms:
+      - Diagnosis
+    - name: Discussion of Medical Causation and Apportionment
+      rule: concise_summary
+    - name: Disability Status
+      rule: copy
+    - name: Work Restrictions and Whole Person Impairment
+      rule: summary
+    - name: Apportionment
+      rule: copy
+    - name: Future Medical Care
+      rule: copy
+    - name: Vocational Rehabilitation
+      rule: summary
+  Discharge Summary:
+    output_section: Medical records
+    titles:
+    - DISCHARGE SUMMARY
+    input: image
+    sections:
+    - name: Hospital course
+      rule: copy
+    - name: Diagnosis
+      rule: copy
+      synonyms:
+      - Diagnoses
+    - name: Condition on Discharge
+      rule: copy
+    - name: Disposition
+      rule: copy
+  PQME Report:
+    output_section: Medical records
+    titles:
+    - PANEL QUALIFIED MEDICAL EVALUATION
+    - PQME
+    input: image
+    sections:
+    - name: DOI
+      rule: copy
+    - name: History of Injury and Presenting Condition
+      rule: copy
+    - name: Subjective Complaints
+      rule: copy
+    - name: Diagnoses
+      rule: copy
+      synonyms:
+      - Diagnosis
+    - name: Past Medical History
+      rule: copy
+      to_confirm: true
+    - name: Causation
+      rule: copy_last_2_lines
+    - name: Whole-Person Impairment
+      rule: copy
+    - name: Apportionment
+      rule: copy
+    - name: Future Medical Treatment
+      rule: copy
+  Disability Retirement Evaluation:
+    output_section: Miscellaneous reports
+    titles:
+    - DISABILITY RETIREMENT EVALUATION
+    input: pdf
+    sections: []
+  Video Conference Disposition:
+    output_section: Miscellaneous reports
+    titles:
+    - VIDEO CONFERENCE DISPOSITION
+    input: null
+    sections: []
+summary_of_all_records:
+  line_format: '{condition} was mentioned from {first} – {last}, a total of {count}
+    times.'
+  single_format: '{condition} was mentioned on {first}, a total of 1 time.'

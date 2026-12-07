@@ -1,0 +1,235 @@
+{
+  "patient": "Test Patient A",
+  "date_of_injury": "01/05/2025",
+  "pages": 16,
+  "reports": [
+    {
+      "index": 0,
+      "type": "Cover letter",
+      "title": "DECLARATION REGARDING RECORDS",
+      "date": "06/28/2025",
+      "doctor": "R. Lane, Records Custodian",
+      "kind": "text",
+      "start_page": 1,
+      "end_page": 1,
+      "duplicate_of": null,
+      "sections": {
+        "Declaration": "I declare that the records enclosed were provided to the evaluating physician in compliance with the applicable labor code. The total page count of the documents provided to the physician is listed on the index. I declare under penalty of perjury that the foregoing statements are true and correct."
+      }
+    },
+    {
+      "index": 1,
+      "type": "Consultation Report",
+      "title": "CONSULTATION REPORT",
+      "date": "01/10/2025",
+      "doctor": "Dr. Maya Chen, MD",
+      "kind": "text",
+      "start_page": 2,
+      "end_page": 2,
+      "duplicate_of": null,
+      "sections": {
+        "Chief Complaint": "Low back pain radiating to the left leg after lifting a heavy box at work on 01/05/2025.",
+        "History of Present Illness": "The patient reports sudden onset of low back pain while lifting at work. Pain is rated 7 out of 10 and worsens with sitting. There is numbness in the left foot. Conservative care with rest and over-the-counter medication gave little relief.",
+        "Past Medical History": "Hypertension, controlled with medication. No history of diabetes.",
+        "Medications": "Lisinopril 10 mg daily. Ibuprofen 400 mg as needed.",
+        "Diagnoses": "1. Lumbar radiculopathy, left. 2. Hypertension.",
+        "Plan": "MRI of the lumbar spine. Physical therapy twice weekly for six weeks. Follow up in four weeks."
+      }
+    },
+    {
+      "index": 2,
+      "type": "X-ray",
+      "title": "X-RAY REPORT: LUMBAR SPINE",
+      "date": "01/08/2025",
+      "doctor": "Dr. Omar Haddad, MD",
+      "kind": "scan",
+      "start_page": 3,
+      "end_page": 3,
+      "duplicate_of": null,
+      "sections": {
+        "Technique": "AP and lateral views of the lumbar spine.",
+        "Findings": "Mild loss of disc height at L4-L5. No fracture. Alignment is normal.",
+        "Conclusion": "Mild degenerative disc change at L4-L5. No acute osseous abnormality."
+      }
+    },
+    {
+      "index": 3,
+      "type": "MRI",
+      "title": "MRI LUMBAR SPINE WITHOUT CONTRAST",
+      "date": "01/30/2025",
+      "doctor": "Dr. Omar Haddad, MD",
+      "kind": "text",
+      "start_page": 4,
+      "end_page": 4,
+      "duplicate_of": null,
+      "sections": {
+        "Comparison": "Radiographs of the lumbar spine dated 01/08/2025.",
+        "Technique": "Multiplanar multisequence MRI of the lumbar spine without contrast.",
+        "Findings": "At L4-L5 there is a left paracentral disc herniation measuring 6 mm with contact of the traversing left L5 nerve root. Mild facet arthropathy at L4-L5 and L5-S1. The conus terminates normally at L1. No fracture or marrow lesion. The remaining levels show no significant canal or foraminal narrowing. Paraspinal soft tissues are unremarkable.",
+        "Impression": "1. Left paracentral disc herniation at L4-L5 contacting the left L5 nerve root. 2. Mild facet arthropathy at L4-L5 and L5-S1."
+      }
+    },
+    {
+      "index": 4,
+      "type": "EKG",
+      "title": "ELECTROCARDIOGRAM REPORT",
+      "date": "02/13/2025",
+      "doctor": "Dr. Priya Nair, MD",
+      "kind": "scan",
+      "start_page": 5,
+      "end_page": 5,
+      "duplicate_of": null,
+      "sections": {
+        "Indication": "Pre-operative evaluation.",
+        "Measurements": "Heart rate 72 bpm. PR interval 160 ms. QRS duration 88 ms. QTc 410 ms.",
+        "Impression": "Normal sinus rhythm. No acute ST or T wave changes. Normal tracing."
+      }
+    },
+    {
+      "index": 5,
+      "type": "Operative report",
+      "title": "OPERATIVE REPORT",
+      "date": "02/14/2025",
+      "doctor": "Dr. Samuel Ortiz, MD",
+      "kind": "text",
+      "start_page": 6,
+      "end_page": 6,
+      "duplicate_of": null,
+      "sections": {
+        "Preoperative Diagnoses": "Left L4-L5 disc herniation with left L5 radiculopathy.",
+        "Postoperative Diagnoses": "Left L4-L5 disc herniation with left L5 radiculopathy.",
+        "Procedure": "Left L4-L5 microdiscectomy.",
+        "Anesthesia": "General endotracheal anesthesia.",
+        "Description of Procedure": "The patient was placed prone on the operating table. A midline incision was made over L4-L5. The left lamina was exposed and a partial laminotomy was performed. The herniated disc fragment was identified compressing the L5 nerve root and was removed. The nerve root was decompressed and moved freely at the end of the procedure. The wound was irrigated and closed in layers. There were no complications. Estimated blood loss was 50 mL. The patient was taken to recovery in stable condition."
+      }
+    },
+    {
+      "index": 6,
+      "type": "Discharge Summary",
+      "title": "DISCHARGE SUMMARY",
+      "date": "02/15/2025",
+      "doctor": "Dr. Samuel Ortiz, MD",
+      "kind": "text",
+      "start_page": 7,
+      "end_page": 7,
+      "duplicate_of": null,
+      "sections": {
+        "Hospital course": "The patient underwent an uncomplicated left L4-L5 microdiscectomy on 02/14/2025. Leg pain improved after surgery. Blood pressure was monitored for hypertension and remained stable.",
+        "Diagnosis": "Left L4-L5 disc herniation, status post microdiscectomy.",
+        "Condition on Discharge": "Stable. Ambulating independently.",
+        "Disposition": "Discharged home with outpatient physical therapy."
+      }
+    },
+    {
+      "index": 7,
+      "type": "Progress Note",
+      "title": "PROGRESS NOTE",
+      "date": "03/02/2025",
+      "doctor": "Dr. Maya Chen, MD",
+      "kind": "handwritten",
+      "start_page": 8,
+      "end_page": 8,
+      "duplicate_of": null,
+      "sections": {}
+    },
+    {
+      "index": 8,
+      "type": "Office Visit",
+      "title": "OFFICE VISIT",
+      "date": "04/22/2025",
+      "doctor": "Dr. Maya Chen, MD",
+      "kind": "text",
+      "start_page": 9,
+      "end_page": 9,
+      "duplicate_of": null,
+      "sections": {
+        "Subjective": "Six weeks after surgery the patient reports leg pain has resolved. Mild low back stiffness remains. Snoring and daytime sleepiness reported by spouse.",
+        "Objective": "Blood pressure 138/86. Straight leg raise negative. Strength 5 out of 5 in both legs.",
+        "Diagnoses": "1. Status post lumbar microdiscectomy, improving. 2. Hypertension. 3. Suspected sleep apnea.",
+        "Plan": "Continue home exercise program. Refer for sleep study. Recheck blood pressure in three months."
+      }
+    },
+    {
+      "index": 9,
+      "type": "Sleep Study",
+      "title": "SLEEP STUDY REPORT",
+      "date": "05/09/2025",
+      "doctor": "Dr. Lena Brooks, MD",
+      "kind": "scan",
+      "start_page": 10,
+      "end_page": 10,
+      "duplicate_of": null,
+      "sections": {
+        "Technical": "Full overnight polysomnography with four channels of EEG, EOG, chin EMG, EKG and oximetry.",
+        "Comments": "Loud snoring was noted before CPAP. The patient tolerated CPAP well.",
+        "Conclusion": "1. Moderate obstructive sleep apnea with an apnea-hypopnea index of 22 events per hour. 2. Sleep apnea and snoring resolved with nasal CPAP at 10 cm H2O."
+      }
+    },
+    {
+      "index": 10,
+      "type": "Medical-Legal Report",
+      "title": "MEDICAL-LEGAL REPORT",
+      "date": "06/18/2025",
+      "doctor": "Dr. Henry Walsh, MD",
+      "kind": "text",
+      "start_page": 11,
+      "end_page": 13,
+      "duplicate_of": null,
+      "sections": {
+        "Job description": "The patient works as a warehouse associate. The job requires lifting boxes of up to 50 pounds, standing for most of an eight-hour shift, and frequent bending.",
+        "History of Present Illness": "On 01/05/2025 the patient felt sharp low back pain while lifting a box at work. Pain spread to the left leg. Imaging showed an L4-L5 disc herniation and the patient underwent microdiscectomy on 02/14/2025 with improvement of leg pain.",
+        "Prior Occupations": "Delivery driver for four years and retail stock clerk for three years.",
+        "Past Medical History": "Hypertension. Moderate obstructive sleep apnea treated with CPAP. No history of diabetes.",
+        "Past Surgical History": "Left L4-L5 microdiscectomy on 02/14/2025. Appendectomy in 2010.",
+        "Social History": "Married with two children. Does not smoke. Drinks alcohol socially on weekends.",
+        "Medications": "Lisinopril 10 mg daily.",
+        "Work History": "Employed with the current employer since 2019 without prior work injuries.",
+        "Diagnoses": "1. Lumbar disc herniation at L4-L5, status post microdiscectomy. 2. Hypertension, non-industrial. 3. Obstructive sleep apnea, non-industrial.",
+        "Discussion of Medical Causation and Apportionment": "The lifting event on 01/05/2025 is consistent with the mechanism of an acute disc herniation. Imaging before the injury is not available, but the mild degenerative change seen on X-ray suggests a pre-existing contribution. Within reasonable medical probability the injury is industrial, with a portion attributable to pre-existing degenerative disease.",
+        "Disability Status": "The patient has reached maximum medical improvement as of 06/18/2025.",
+        "Work Restrictions and Whole Person Impairment": "The patient should avoid lifting more than 25 pounds and avoid repetitive bending. Whole person impairment is rated at 10 percent under the applicable guides.",
+        "Apportionment": "Eighty percent of the permanent disability is apportioned to the industrial injury and twenty percent to pre-existing degenerative disease.",
+        "Future Medical Care": "The patient should have access to physician visits for flare-ups of low back pain, a course of physical therapy of up to twelve sessions per year, and anti-inflammatory medication as needed.",
+        "Vocational Rehabilitation": "The patient is a candidate for a supplemental job displacement benefit if the employer cannot accommodate the lifting restriction."
+      }
+    },
+    {
+      "index": 11,
+      "type": "PQME Report",
+      "title": "PANEL QUALIFIED MEDICAL EVALUATION",
+      "date": "07/20/2025",
+      "doctor": "Dr. Grace Kim, MD",
+      "kind": "scan",
+      "start_page": 14,
+      "end_page": 15,
+      "duplicate_of": null,
+      "sections": {
+        "DOI": "01/05/2025.",
+        "History of Injury and Presenting Condition": "Low back injury while lifting a box at work, followed by left leg pain and surgery on 02/14/2025.",
+        "Subjective Complaints": "Intermittent low back ache after prolonged standing. No leg pain.",
+        "Diagnoses": "Lumbar disc herniation at L4-L5, status post microdiscectomy.",
+        "Past Medical History": "Hypertension and obstructive sleep apnea.",
+        "Causation": "The mechanism of injury was reviewed with the patient. The records were reviewed in full. The injury arose out of and in the course of employment. Causation is industrial.",
+        "Whole-Person Impairment": "10 percent whole person impairment.",
+        "Apportionment": "80 percent industrial and 20 percent non-industrial.",
+        "Future Medical Treatment": "Physical therapy for flare-ups and anti-inflammatory medication as needed."
+      }
+    },
+    {
+      "index": 12,
+      "type": "EKG",
+      "title": "ELECTROCARDIOGRAM REPORT",
+      "date": "02/13/2025",
+      "doctor": "Dr. Priya Nair, MD",
+      "kind": "scan",
+      "start_page": 16,
+      "end_page": 16,
+      "duplicate_of": 4,
+      "sections": {
+        "Indication": "Pre-operative evaluation.",
+        "Measurements": "Heart rate 72 bpm. PR interval 160 ms. QRS duration 88 ms. QTc 410 ms.",
+        "Impression": "Normal sinus rhythm. No acute ST or T wave changes. Normal tracing."
+      }
+    }
+  ]
+}
